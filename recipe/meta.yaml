@@ -24,11 +24,13 @@ requirements:
     - hatch-vcs >=0.2.0
   run:
     - python >={{ python_min }}
-    - conda >=26.1.1
+  run_constrained:
+    - conda >=26.11.0
 
 test:
   requires:
     - python {{ python_min }}.*
+    - conda
   imports:
     - conda_self
   commands:
