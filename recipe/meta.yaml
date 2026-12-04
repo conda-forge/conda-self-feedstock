@@ -1,4 +1,4 @@
-{% set version = "0.3.0" %}
+{% set version = "0.4.0" %}
 
 package:
   name: conda-self
@@ -6,7 +6,7 @@ package:
 
 source:
   url: https://github.com/conda-incubator/conda-self/archive/{{ version }}.tar.gz
-  sha256: 59ac0446537c94fc16177007ee4593dbd713e04432ca4a191badb799dfb26068
+  sha256: ec39c951869b1854237b8c8f6ef072ca0c3cdebf9997312c28ff8bc55f3fd9c8
 
 build:
   number: 0
